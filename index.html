@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <title>Garuda Documentation</title>
+
+    <!-- Favicons -->
+    <link href="assets/img/favIcon.svg" rel="icon" />
+    <link href="assets/img/favicon.svg" rel="apple-touch-icon" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+      rel="stylesheet"
+    />
+
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/glightbox/css/glightbox.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+
+    <!-- Template Main CSS File -->
+    <link href="assets/css/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- ======= Mobile nav toggle button ======= -->
+    <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
+
+    <!-- ======= Header ======= -->
+    <header id="header">
+      <div class="d-flex flex-column">
+        <div class="profile">
+          <a href="index.html"
+            ><img src="./assets//img//Logo.svg" alt="" class="img-fluid"
+          /></a>
+        </div>
+
+        <nav id="navbar" class="nav-menu navbar">
+          <ul>
+            <li>
+              <a href="#introduction" class="nav-link scrollto active"
+                ><i class="bx bx-home"></i> <span>Introduction</span></a
+              >
+            </li>
+            <li>
+              <a href="#template-overview" class="nav-link scrollto"
+                ><i class="bx bx-file-blank"></i>
+                <span>Template Overview</span></a
+              >
+            </li>
+            <li>
+              <a href="#getting-started" class="nav-link scrollto"
+                ><i class="bx bx-sun"></i> <span>Getting Started</span></a
+              >
+            </li>
+            <li>
+              <a href="#ui-components-and-modules" class="nav-link scrollto"
+                ><i class="bx bx-text"></i>
+                <span>UI Components and Modules</span></a
+              >
+            </li>
+            <li>
+              <a href="#api-integration-guide" class="nav-link scrollto"
+                ><i class="bx bx-edit"></i>
+                <span>API Integration Guide</span></a
+              >
+            </li>
+            <li>
+              <a href="#customization-guide" class="nav-link scrollto"
+                ><i class="bx bx-pencil"></i>
+                <span>Customization Guide</span></a
+              >
+            </li>
+
+             <li>
+              <a href="#Whatsapp-bot-setup" class="nav-link scrollto"
+                ><i class="bx bxl-whatsapp"></i>
+                <span>Meta Whatsapp Setup Guide</span></a
+              >
+            </li>
+            <li>
+              <a href="#deployment-guide" class="nav-link scrollto"
+                ><i class="bx bx-server"></i> <span>Deployment Guide</span></a
+              >
+            </li>
+            <li>
+              <a href="#troubleshooting-and-faq" class="nav-link scrollto">
+                <i class="bi bi-patch-question"></i>
+                <span>Troubleshooting and FAQ</span></a
+              >
+            </li>
+            <li>
+              <a href="#support-and-updates" class="nav-link scrollto">
+                <i class="bi bi-headset"></i>
+
+                <span>Support and Updates</span></a
+              >
+            </li>
+            <li>
+              <a href="#appendix" class="nav-link scrollto"
+                ><i class="bi bi-clipboard-check"></i> <span>Appendix</span></a
+              >
+            </li>
+          </ul>
+        </nav>
+        <!-- .nav-menu -->
+      </div>
+    </header>
+    <!-- End Header -->
+
+    <!-- ======= Hero Section ======= -->
+    <section
+    id="hero"
+    class="d-flex flex-column justify-content-center align-items-center"
+  >
+    <div class="hero-container" data-aos="fade-in">
+      <h1>Garuda</h1>
+      <p>
+        Clinical Management Application for
+        <span
+          class="typed"
+          data-typed-items="Clinics, Doctors ,Health Centers"
+        ></span>
+      </p>
+    </div>
+  </section>
+  
+
+    <!-- End Hero -->
+
+    <main id="main">
+      <!-- ======= Introduction Section ======= -->
+
+      <section id="introduction" class="section-padding">
+        <div class="container">
+          <div class="section-title ">
+            <h2>Introduction</h2>
+            <p>Welcome to Garuda, your ultimate clinical management solution</p>
+          </div>
+      
+          <div class="product-details">
+            <!-- Product Name -->
+            <div class="">
+              <div class="d-flex col-12   gap-2">
+                <h3>Product Name:</h3>
+                <h3><strong>Garuda</strong></h3>
+              </div>
+      
+              <!-- Overview -->
+              <div class="col-lg-9">
+                <h3 class="mb-2">Overview:</h3>
+                <p>
+               Garuda is a lightweight clinical management platform that helps healthcare providers organize schedules , appointments and consultations effortlessly, while keeping patients connected through WhatsApp for appointments, reminders, reports, and billing.
+                </p>
+              </div>
+            </div>
+      
+ <!-- Key Features -->
+<div class="key-features">
+  <h3>Key Features:</h3>
+
+  <!-- Admin Dashboard Features -->
+  <h5>Clinics Module Features:</h5>
+  <ul class="feature-list">
+    <li><strong>Centralized Dashboard:</strong> This provides a clear overview of daily patient activity, including appointment logs, counts, and weekly comparison stats for scheduled and canceled visits.</li>
+    <li><strong>Appointment Management:</strong> Appointments can be scheduled for individual patients, with access to relevant reports and records. Doctors can conduct consultations based on the scheduled order and time, and seamlessly add prescriptions and consultation notes during the session.</li>
+    <li><strong>Settings:</strong> In the settings section, you can manage hospital details, configure doctor slots, and add billing items and billing types.</li>
+    <li><strong>Nurse Module:</strong> Allows nurses to add vital entries for specific appointments.</li>
+    <li><strong>Billing:</strong> Generate bill reports for a patient based on consultation charges and the services provided</li>
+  </ul>
+
+
+   <h5>Sales Module Features:</h5>
+  <ul class="feature-list">
+    <li><strong>Onboarding staffs :</strong> Staffs are onboarded by Sales Admin to connect with clinics</li>
+    <li><strong>Onboarding Clinics :</strong> Clinics are onboarded based on the plans they choose (TRIAL , PREMIUM , PRO , ELITE) </li>
+    <li><strong>Clinic Details :</strong>Details of the clinics , individual documents , payment history can be viewed and subscriptions can be cancelled if requested by the clinic</li>
+    <li><strong>Whats app integration :</strong>Whats app Token , phoneNumberId can be added for individual clinic by this way whatsapp appointment booking for that hospital is enabled</li>
+    <li><strong>Staffs Details :</strong> Onboarded sales executive details can be viewed and edited </li>
+  </ul>
+
+      
+            <!-- Target Audience -->
+          <div class="target-audience">
+  <h3>Target Audience:</h3>
+  <ul>
+    <li><strong>Hospitals & Clinics:</strong> Medical institutions seeking efficient tools to manage appointments, consultations, and billing.</li>
+    <li><strong>Doctors & Specialists:</strong> Individual practitioners or specialist doctors who want to streamline their daily schedule and patient records.</li>
+    <li><strong>Nurses & Medical Staff:</strong> Frontline healthcare providers responsible for recording vitals and assisting in patient care.</li>
+    <li><strong>Diagnostic Centers:</strong> Labs and testing facilities looking to integrate reporting and appointment modules.</li>
+    <li><strong>Healthcare Administrators:</strong> Professionals managing hospital operations, slot management, and patient flow.</li>
+    <li><strong>Patients:</strong> Individuals who benefit from simplified appointment booking and access to reports via WhatsApp or the portal.</li>
+  </ul>
+</div>
+            
+      
+            <!-- Demo Link -->
+            <div class="demo-link">
+              <h3>Explore the Demo:</h3>
+              <p>
+                Get a glimpse of Garuda in action by checking out the live demo of the Doctor dashboard and Sales Module
+              </p>
+              <p>
+                Demo (Doctor Dashboard): <a href="https://zealous-river-0365af610.6.azurestaticapps.net/" target="_blank">View Demo</a>
+              </p>
+
+              <p><strong>Demo Credentials for Doctor:</strong></p>
+              <ul>
+                <li><strong>Email:</strong> samyuktha@gmail.com</li>
+                <li><strong>Password:</strong>samyuktha12345</li>
+              </ul>
+
+                <p><strong>Demo Credentials for Sales Admin:</strong></p>
+              <ul>
+                <li><strong>Email:</strong> pujashri1100@gmail.com</li>
+                <li><strong>Password:</strong>puja@12345</li>
+              </ul>
+
+               <p><strong>Demo Credentials for Sales Executive:</strong></p>
+              <ul>
+                <li><strong>Email:</strong> puja@squashapps.com</li>
+                <li><strong>Password:</strong>puja12345</li>
+              </ul>
+            </div>
+      
+
+          </div>
+        </div>
+      </section>
+
+          <!-- ======= Template Overview Section ======= -->
+          <section id="template-overview">
+            <div class="container">
+              <div class="section-title">
+                <h2>Template Overview</h2>
+              </div>
+          
+              <div class="overview-content">
+          
+                <!-- Layout and Structure Section -->
+                <h3>Layout and Structure</h3>
+                
+                <!-- Admin Frontend Layout Structure -->
+                <h4 class="mt-3">Admin Dashboard Frontend Layout Structure</h4>
+                <img src="./assets/img/Dashboard_Structure.png" alt="Admin Dashboard Frontend Layout" />
+                <p>The Admin Dashboard is designed for a clean, responsive layout that scales with different screen sizes . The key sections are organized in an intuitive, user-friendly manner to view the rquired details efficiently</p>
+          
+                <h4>Backend Layout Structure</h4>
+                <img src="./assets/img/backend_layout-structure.png" alt="Admin Backend Layout Structure" />
+                <p>The backend structure is built to support data management for the entire platform, focusing on efficient storage and retrieval of hospital-related data, patient information, billings, and appointment booking histories. This ensures smooth data flow between the dashboard </p>
+          
+                <h3>Navigation Structure</h3>
+                <p> The Garuda portal  have intuitive navigation structures that ensure easy and efficient user flow. The navigation elements include:</p>
+                <ul>
+                  <li>Sidebar navigation for the portal, providing easy access to sections like appointment management, nurse module , consultation , settings, billings, etc.</li>
+                </ul>
+          
+                <h3>Customizability</h3>
+                <p>The Garuda application is designed to be highly customizable to suit your specific needs:</p>
+                <ul>
+                  <li>Easier to book appointments , handle appointments reports , billings and consultation </li>
+                  <li>Easily add new hospitals , appointments , onboard users , update or edit all the details if necessary.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        
+<!-- ======= Get Started Section ======= -->
+<section id="getting-started">
+  <div class="container">
+    <div class="section-title">
+      <h2>Getting Started</h2>
+    </div>
+
+    <div class="getting-started-content">
+      <!-- Installation Requirements -->
+      <h3>Installation Requirements</h3>
+      <p>Before you can install and run the Garuda application, ensure that your system meets the following requirements:</p>
+      <ul>
+        <li><strong>Node.js</strong> (v18 or higher)</li>
+        <li><strong>npm</strong> (for managing frontend and backend dependencies)</li>
+        <li><strong>loopback.js</strong> (for the backend framework)</li>
+        <li><strong>MongoDB</strong> (as the database)</li>
+      </ul>
+
+      <!-- Installation Guide -->
+      <h3>Installation Guide</h3>
+      <p>Follow the steps below to install and run the Garuda dashboard for both frontend and backend using the provided zip folders:</p>
+
+      <!-- Frontend Installation -->
+      <h4>Frontend (client) Installation</h4>
+      <ol>
+        <li>Download and extract the <strong>client</strong> zip folder to your local machine.</li>
+        <li>Navigate into the extracted client folder:
+          <pre>cd client</pre>
+        </li>
+        <li>Install the required dependencies by running:
+          <pre><code>npm install</code></pre>
+        </li>
+        <li>Create a `.env` file in the root of your client directory with the following settings:</li>
+      </ol>
+
+      <!-- Backend Installation -->
+      <h4>Backend (server) Installation (loopback.js and MongoDB)</h4>
+      <ol>
+        <li>Download and extract the <strong>server</strong> zip folder to your local machine.</li>
+        <li>Navigate into the extracted server folder:
+          <pre><code>cd server</code></pre>
+        </li>
+        <li>Install backend dependencies by running:
+          <pre><code>npm install</code></pre>
+           <pre><code>npm install -g pm2</code></pre>
+        </li>
+        <li>Ensure MongoDB is running locally or use a cloud-based MongoDB connection.</li>
+        <li>Create a `.env` file in the root of your server directory with the following settings:</li>
+        <pre><code>
+# ================== App Configuration ==================
+JPORT=9090
+NODE_ENV=dev
+
+# ================== MongoDB Configuration ==================
+DB_CONNECTOR=mongodb
+DEV_DB_CONNECTION_STRING=<YOUR_LOCAL_OR_CLOUD_MONGODB_URI>
+
+# ================== AWS S3 Configuration ==================
+S3_REGION=ap-south-1
+AWS_BUCKET=<YOUR_AWS_BUCKET_ID>
+S3_ACCESSKEYID=<YOUR_AWS_ACCESS_KEY_ID>
+S3_SECRETACCESSKEY=<YOUR_AWS_SECRET_ACCESS_KEY>
+
+# ================== Azure Blob Storage (Optional) ==================
+AZURE_BLOB_CONNECTION_STRING=<YOUR_AZURE_CONNECTION_STRING>
+AZURE_BLOB_CONTAINER_NAME=garuda-prod
+
+# ================== Authentication ==================
+JWT_SECRET=<YOUR_JWT_SECRET_HERE>
+
+# ================== Razorpay (Optional) ==================
+RAZORPAY_KEY=<YOUR_RAZORPAY_KEY>
+RAZORPAY_SECRET=<YOUR_RAZORPAY_SECRET>
+
+# ================== WhatsApp API (Optional) ==================
+WHATSAPP_API=<YOUR_WHATSAPP_API_ENDPOINT>
+
+# ================== Mailjet Configuration ==================
+MAILJET_APIKEY=<YOUR_MAILJET_API_KEY>
+MAILJET_SECRETKEY=<YOUR_MAILJET_SECRET_KEY>
+FROMEMAIL=<YOUR_SENDER_EMAIL>
+FROMNAME=Admin_Garuda
+PASSWORD_TEMPLATE=<PASSWORD_TEMPLATE_ID_IF_APPLICABLE>
+
+# ================== OpenAI API (Optional) ==================
+OPENAI_API_KEY=<YOUR_OPENAI_API_KEY>
+
+# ================== Firebase Admin SDK JSON ==================
+FIREBASE_JSON='{
+  "type": "<TYPE>",
+  "project_id": "<PROJECT_ID>",
+  "private_key_id": "<PRIVATE_KEY_ID>",
+  "private_key": "<PRIVATE_KEY>",
+  "client_email": "<CLIENT_EMAIL>",
+  "client_id": "<CLIENT_ID>",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "<CLIENT_CERT_URL>",
+  "universe_domain": "googleapis.com"
+}'
+        </code></pre>
+      </ol>
+
+      <!-- Running the Application -->
+      <h3>Running the Application</h3>
+
+      <!-- Frontend Running -->
+      <h4>Frontend (client)</h4>
+      <p>To run the frontend part of the Garuda application, use the following command:</p>
+      <pre><code>npm run dev</code></pre>
+      <p>This will start the frontend development server at <strong>http://localhost:5173</strong>.</p>
+
+      <!-- Backend Running -->
+      <h4>Backend (server - loopback.js)</h4>
+      <p>To run the backend Express server, use the following command:</p>
+      <pre><code>pm2 start ecosystem.config.js --env dev</code></pre>
+      <p>The backend server will run on <strong>http://localhost:9090</strong> (configured in your `.env` file). Ensure MongoDB is running and the database connection is properly configured.</p>
+
+      <!-- Accessing the Dashboard -->
+      <h4>Accessing the Dashboard</h4>
+      <p>Once both frontend and backend are running, open your browser and go to:</p>
+      <pre><code>http://localhost:5173</code></pre>
+      <p>Log in using your credentials to start working with Garuda!</p>
+    </div>
+  </div>
+</section>
+
+    
+    <!-- ======= UI Components and Modules ======= -->
+<section id="ui-components-and-modules">
+  <div class="container">
+    <div class="section-title">
+      <h2>UI Components & Modules</h2>
+    </div>
+
+ <div class="ui-components-content">
+  <h3>1. Dashboard Components</h3>
+  <p>
+    The dashboard includes a collection of dynamic UI components that provide
+    real-time insights into appointment activity for doctors and admins.
+  </p>
+  <ul>
+    <li>
+      <strong>Appointment Summary Cards:</strong> Displays key metrics such as
+      scheduled, completed, upcoming, and cancelled appointments with visual
+      icons for quick interpretation.
+    </li>
+    <li>
+      <strong>Charts:</strong> Shows appointment data trends over the last
+      7 days using <code>Chart.js</code> via PrimeReact's
+      <code>&lt;Chart /&gt;</code> component:
+      <ul>
+        <li>
+          Bar Chart: Compares scheduled vs cancelled appointments.
+        </li>
+        <li>
+          Line Chart: Displays the trend of scheduled appointments over time.
+        </li>
+      </ul>
+    </li>
+    <li>
+      <strong>Patient Log:</strong> Displays a scrollable list of today's
+      patients for doctors, including time, name, avatar, and appointment
+      status.
+    </li>
+    <li>
+      <strong>Role-based View:</strong> Admins see appointment summaries and charts; doctors see summaries, charts, and patient logs.
+    </li>
+  </ul>
+</div>
+
+      <h3>2. Forms and Inputs</h3>
+      <p>Forms are essential for interacting with the Garuda application and booking appointments. Below are some common forms and inputs:</p>
+      <ul>
+        <li>Direct appointment Booking Form: Customize forms for creating, modifying, or canceling appointments.</li>
+        <li>Vital Entry Forms: Add forms to add vital entries for a particular patient</li>
+        <li>Consultation Forms: Performing Consultation and updating details and prescriptions</li>
+        <li>Form Validation: Utilize form validation libraries like <code>Formik</code> to ensure proper input validation.</li>
+      </ul>
+
+      <h3>3. Modal and Popup Modules</h3>
+      <p>Modals are useful for displaying additional information or confirming user actions within the clinical management system.</p>
+      <ul>
+        <li>Confirmation Modals: Use these to confirm actions like deleting or cancelling the appointment  or any specific actions.</li>
+      </ul>
+
+      <h3>4. Customizable Themes and Layouts</h3>
+      <p>The Garuda template comes with a flexible theme that can be easily customized. You can adjust the theme colors, fonts, and layout settings through SCSS variables.</p>
+      <ul>
+        <li>Color Scheme: Modify primary, secondary, and background colors based on the requirement</li>
+        <li>Typography: Adjust font-family and font-size properties for different sections to match the event's style.</li>
+        <li>Layout Adjustments: Customize the layout of the sidebar, header, or main content sections according to your dashboard's needs.</li>
+      </ul>
+
+      <h3>5. Data Tables and Pagination</h3>
+      <p>For displaying large sets of appointments-related data, use responsive data tables with pagination and filtering options.</p>
+      <ul>
+        <li>Reports Data Table: Display and manage appointment data with search and filter capabilities.</li>
+        <li>Billing Table :  Display and manage Billing data with search and filter capabilities..</li>
+        <li>Pagination: Use pagination to display long lists of data in a more manageable way.</li>
+      </ul>
+
+      <h3>6. Charts and Data Visualization</h3>
+      <p>Data visualization components are key for displaying appointment insights in a visually appealing way. Here's what you can use:</p>
+      <ul>
+        <li>Bar Charts: For showing appointments scheduled and cancelled</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+    
+ <!-- ======= API Integration Guide  ======= -->
+<section id="api-integration-guide">
+  <div class="container">
+    <div class="section-title">
+      <h2>API Integration Guide</h2>
+    </div>
+
+    <div class="api-integration-content">
+      <h3>1. Appointments API</h3>
+      <p>APIs to book appointments and get details.</p>
+      <ul>
+        <li>
+          <strong>Create an appointment :</strong>
+          <code>POST /appointments/cms</code>
+        </li>
+          <li>
+          <strong>get all the appointments :</strong>
+          <code>GET /appointments/cms</code>
+        </li>
+         <li>
+          <strong>delete all the appointments : </strong>
+          <code>del /appointments/{id}</code>
+        </li>
+         <li>
+          <strong>cancel an appointment : </strong>
+          <code>POST /appointments/cms/{uniqueId}/cancel</code>
+        </li>
+         <li>
+          <strong>update an appointment : </strong>
+          <code>PATCH /appointments</code>
+        </li>
+      </ul>
+
+      <h3>2. Prescriptions API</h3>
+      <p>Endpoints for adding prescriptions during consultation.</p>
+      <ul>
+        <li><strong>Create Prescription : </strong><code>POST /prescriptions/cms</code></li>
+        <li><strong>Get Prescriptions : </strong><code>GET /prescriptions</code></li>
+        <li><strong>Delete Prescriptions : </strong><code>Del /prescriptions/{id}</code></li>
+      </ul>
+
+      <h3>3. Slots API</h3>
+      <p>APIs for managing slots.</p>
+      <ul>
+        <li><strong>Create slots : </strong><code>POST /appointment-schedules</code></li>
+        <li><strong>Get appointment Slots : </strong><code>GET /appointment-schedules</code></li>
+        <li><strong>Get appointment slots by ID : </strong><code>GET /appointment-schedules/{id}</code></li>
+        <li><strong>Delete appointment slots : </strong><code>DELETE /appointment-schedules/{id}</code></li>
+      </ul>
+
+      <h3>4. Billing API</h3>
+      <p>APIs for Billing Module.</p>
+      <ul>
+        <li><strong>Create bill type : </strong><code>POST /billing-item-typest</code></li>
+        <li><strong>Delete bill type : </strong><code>DEL /billing-item-types/{id}</code></li>
+        <li><strong>Edit bill type : </strong><code>PATCH /billing-item-types/{id}</code></li>
+        <li><strong>Create bill item : </strong><code>POST /billing-items</code></li>
+        <li><strong>Delete bill item : </strong><code>DEL /billing-itemS/{id}</code></li>
+        <li><strong>Edit bill item : </strong><code>PATCH /billing-items/{id}</code></li>
+        <li><strong>Create billing : </strong><code>POST /billings/cms</code></li>
+        <li><strong>Get billings : </strong><code>GET /billings/cms</code></li>
+        <li><strong>Generate Report : </strong><code>GET /final-invoice/pdf/cms/{id}</code></li>
+      </ul>
+
+      <h3>5. User Management API</h3>
+      <p>APIs for adding hospitals and users </p>
+      <ul>
+        <li><strong>Create Clinics : </strong><code>POST /hospitals</code></li>
+        <li><strong>Edit Clinics : </strong><code>PATCH /hospitals/{id}</code></li>
+        <li><strong>Delete Clinics : </strong><code>DELETE /hospitals/{id}</code></li>
+        <li><strong>Create User : </strong><code>POST /users/cms</code></li>
+        <li><strong>User List : </strong><code>GET /users/{id}</code></li>
+        <li><strong>Edit User : </strong><code>PATCH /users/cms/update</code></li>
+        <li><strong>Login : </strong><code>POST /users/login</code></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!-- ======= End API Integration Guide ======= -->
+   
+ <!-- ======= Customization Guide ======= -->
+<section id="customization-guide">
+  <div class="container">
+    <div class="section-title">
+      <h2>Customization Guide</h2>
+    </div>
+
+    <div class="customization-content">
+
+      <h3>1. Connecting to MongoDB Using Compass</h3>
+      <p>To connect to MongoDB and manage your database using MongoDB Compass, follow these steps:</p>
+      <ul>
+        <li>Install MongoDB Compass from the official MongoDB website: <a href="https://www.mongodb.com/try/download/compass" target="_blank">MongoDB Compass Download</a>.</li>
+        <li>Once installed, open MongoDB Compass and click on the <strong>New Connection</strong> button.</li>
+        <li>Enter your MongoDB connection string. This can be obtained from your MongoDB Atlas account or your local MongoDB setup.</li>
+        <li>Click on the <strong>Connect</strong> button to establish a connection with your MongoDB instance.</li>
+        <li>In the "Database" section of MongoDB Compass, you will see all your collections and documents. You can now manage your data easily using the Compass interface.</li>
+        <li>For more detailed steps, refer to the <a href="https://docs.mongodb.com/compass/current/" target="_blank">MongoDB Compass Documentation</a>.</li>
+      </ul>
+<h3>2. Integrating Razorpay for Payments</h3>
+<p>To integrate <strong>Razorpay</strong> for subscription-based payments in your Garuda dashboard, follow these steps:</p>
+<ul>
+  <li>Create a Razorpay account by visiting <a href="https://razorpay.com" target="_blank">Razorpay's official website</a>.</li>
+  <li>Once your account is set up, go to the Razorpay Dashboard and obtain your <strong>API Key ID</strong> and <strong>Secret</strong> from the "Settings" > "API Keys" section.</li>
+
+<pre><code>
+const razorpay = new Razorpay({
+  key_id: process.env.RAZORPAY_KEY,
+  key_secret: process.env.RAZORPAY_SECRET,
+});
+
+// Create plan
+app.post("/api/create-plan", async (req, res) => {
+  const plan = await razorpay.plans.create({
+    period: "monthly",
+    interval: 1,
+    item: {
+      name: "Garuda Pro Plan",
+      amount: 49900, // Amount in paise (₹499)
+      currency: "INR",
+      description: "Monthly subscription plan for Garuda",
+    },
+  });
+  res.json(plan);
+});
+
+// Create subscription
+app.post("/api/create-subscription", async (req, res) => {
+  const subscription = await razorpay.subscriptions.create({
+    plan_id: req.body.plan_id,
+    customer_notify: 1,
+    total_count: 12,
+  });
+  res.json(subscription);
+});
+</code></pre>
+
+
+  <li>On the frontend, use Razorpay Checkout to complete the payment. Here's an example:</li>
+  <pre><code>
+const options = {
+  key: process.env.RAZORPAY_KEY,
+  subscription_id: 'sub_xyz123', // From backend
+  name: 'Garuda',
+  description: 'Monthly Subscription',
+  handler: function (response) {
+    // Handle subscription activation logic
+  },
+  prefill: {
+    name: user.name,
+    email: user.email,
+  },
+};
+
+const rzp = new window.Razorpay(options);
+rzp.open();
+</code></pre>
+
+  <li>Ensure your server handles **webhooks** to track payment events like successful payments, failed payments, or subscription cancellations.</li>
+</ul>
+    </div>
+  </div>
+</section>
+
+    
+ <!-- ======= Deployment Guide ======= -->
+<section id="deployment-guide">
+  <div class="container">
+    <div class="section-title">
+      <h2>Deployment Guide</h2>
+    </div>
+    <div class="content">
+      <ol>
+        <li>Create a Linux VM in Azure (Ubuntu preferred).</li>
+        <li>Open required ports in Azure NSG (e.g., 22 for SSH, 80 for HTTP, 3000 for app).</li>
+        <li>Connect to VM via SSH:
+          <pre><code>ssh your-user@your-vm-ip</code></pre>
+        </li>
+        <li>Install Node.js and npm:
+          <pre><code>
+curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+sudo apt install -y nodejs
+          </code></pre>
+        </li>
+        <li>Install Git and PM2:
+          <pre><code>
+sudo apt install -y git
+sudo npm install -g pm2
+          </code></pre>
+        </li>
+        <li>Create a directory for the app:
+          <pre><code>mkdir ~/apps && cd ~/apps</code></pre>
+        </li>
+        <li>Clone your LoopBack repo:
+          <pre><code>git clone https://github.com/your-org/your-loopback-app.git</code></pre>
+        </li>
+        <li>Navigate into the project and install dependencies:
+          <pre><code>
+cd your-loopback-app
+npm install
+          </code></pre>
+        </li>
+        <li>Set environment variables or create a <code>.env</code> file if needed.</li>
+        <li>Start the app using PM2:
+          <pre><code>pm2 start server.js --name loopback-app</code></pre>
+        </li>
+        <li>Enable PM2 to auto-start on boot:
+          <pre><code>pm2 save && pm2 startup</code></pre>
+        </li>
+        <li>Install NGINX:
+          <pre><code>sudo apt install -y nginx</code></pre>
+        </li>
+        <li>Configure NGINX reverse proxy:
+          <p>Edit <code>/etc/nginx/sites-available/default</code> and point to <code>http://localhost:3000</code></p>
+        </li>
+        <li>Restart NGINX:
+          <pre><code>sudo systemctl restart nginx</code></pre>
+        </li>
+        <li>Access your app via public IP or domain name in browser.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+
+ <!-- ======= Whatsapp Integration Guide ======= -->
+<section id="Whatsapp-bot-setup">
+  <div class="container">
+    <div class="section-title">
+      <h2>Meta WhatsApp Bot Integration Steps</h2>
+    </div>
+    <div class="content">
+      <ol>
+        <li>Create a Meta Developer account.</li>
+        <li>Create a new app with type <code>Business</code>.</li>
+        <li>Add the <code>WhatsApp</code> product to your app.</li>
+        <li>Connect a Meta Business account.</li>
+        <li>Generate a temporary access token.</li>
+        <li>Copy the test phone number and your phone number ID.</li>
+        <li>Send a test message using this command:
+          <pre><code>
+curl -i -X POST \
+  https://graph.facebook.com/v18.0/YOUR_PHONE_NUMBER_ID/messages \
+  -H "Authorization: Bearer YOUR_ACCESS_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "messaging_product": "whatsapp",
+    "to": "RECIPIENT_PHONE_NUMBER",
+    "type": "text",
+    "text": { "body": "Hello from Meta Bot" }
+}'
+          </code></pre>
+        </li>
+        <li>Create a webhook URL on your server.</li>
+        <li>Add the webhook URL and verify token in app settings.</li>
+        <li>Respond to the GET verification request with the challenge value.</li>
+        <li>Receive and log POST requests (incoming messages/events).</li>
+        <li>Use a real number and generate a permanent token for production.</li>
+      </ol>
+    
+          <h4> Reference Documentation</h4>
+            <a href="https://developers.facebook.com/docs/" target="_blank">
+              Business Management & Phone Numbers
+            </a>
+      
+    </div>
+  </div>
+</section>
+
+    <!-- ======= Troubleshooting and FAQ     ======= -->
+    <section id="troubleshooting-and-faq">
+      <div class="container">
+        <div class="section-title">
+          <h2>Troubleshooting and FAQ</h2>
+        </div>
+    
+        <div class="accordion" id="faqAccordion">
+          <!-- FAQ Item 1 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                1. What is Garuda?
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Garuda is a comprehensive clinical management application built using <strong>React</strong>. It provides a range of features to help you manage appointment,Slot based appointment booking , Billing, appointment booking through whatsapp and more
+              </div>
+            </div>
+          </div>
+    
+    
+          <!-- FAQ Item 3 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                2. What is your refund policy?
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                All sales of Garuda are <strong>final</strong>. We do not offer refunds or exchanges once the product has been purchased. If you encounter any technical issues or have questions, please contact our support team, and we will assist you to the best of our abilities.
+              </div>
+            </div>
+          </div>
+    
+          <!-- FAQ Item 4 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFour">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+               3. What are the differences between the Trial, Premium, Pro, and Elite Plans?
+              </button>
+            </h2>
+            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                <ul>
+                  <li><strong>Trial Plan:</strong> Trial plan includes 14 days trial period without payment , where only one user can be onboarded to use the application.</li>
+                  <li><strong>Premium Plan:</strong>This plan includes monthly  payment and upto 5 users can be onboarded . Users will be charged on monthly basis </li>
+                  <li><strong>Pro Plan:</strong>The Pro plan includes a 6-month payment made upfront, with the 7th month offered for free.</li>
+                  <li><strong>Elite Plan:</strong>The Elite plan provides a 12-month subscription with 2 months offered for free.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <!-- FAQ Item 5 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFive">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                4. I encountered an issue with Garuda. What should I do?
+              </button>
+            </h2>
+            <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                If you're experiencing any issues with Garuda, please reach out to our support team via email at <a href="mailto:info@squashapps.com">info@squashapps.com</a>. Our team is available from Monday to Friday, 9:00 AM to 6:00 PM IST, and will respond to your query within 12 to 24 hours.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- ======= Support and Updates   ======= -->
+    <section id="support-and-updates">
+      <div class="container">
+        <div class="section-title">
+          <h2>Support and Updates</h2>
+        </div>
+    
+        <div class="support-content">
+          <h3>Contact Us</h3>
+          <p>
+            For more information or technical support, please don’t hesitate to
+            contact us via <a href="mailto:info@squashapps.com">info@squashapps.com</a>. Our dedicated team is here to help you every step of the way in deploying your application.
+          </p>
+    
+          <h3>Support Availability</h3>
+          <p>
+            We are available to assist you from <strong>Monday to Friday, 9:00 AM to 6:00 PM IST</strong>. You can expect a response to your queries within 12 to 24 hours during our working days.
+          </p>
+    
+          <p><em>Note:</em> We observe weekends off, so <strong>Saturday and Sunday</strong> are non-working days. We appreciate your understanding and look forward to assisting you promptly during business hours.</p>
+        </div>
+      </div>
+    </section>
+    
+    <!-- ======= Appendix   ======= -->
+    <section id="appendix">
+      <div class="container">
+        <div class="section-title">
+          <h2>Appendix</h2>
+        </div>
+    
+        <!-- Glossary -->
+        <div class="glossary">
+          <h3>Glossary</h3>
+          <ul>
+            <li>
+              <strong>React:</strong> A JavaScript library for building user interfaces, especially for single-page applications, by creating reusable components.
+            </li>
+            <li>
+              <strong>Node.js:</strong> A JavaScript runtime built on Chrome's V8 JavaScript engine, used for building scalable and server-side applications.
+            </li>
+            <li>
+              <strong>MongoDB:</strong> A NoSQL database that stores data in JSON-like documents, offering flexibility and scalability for modern applications.
+            </li>
+            <li>
+              <strong>npm:</strong> Node Package Manager, a package manager for JavaScript, used to manage dependencies and libraries in Node.js and React projects.
+            </li>
+            <li>
+              <strong>Razorpay:</strong> A payment processing platform that enables businesses to accept payments online, supporting various payment methods globally.
+            </li>
+            <li>
+              <strong>Middleware:</strong> A function in Node.js that processes incoming requests before they reach the main logic of the application, often used for handling authentication, logging, or errors.
+            </li>
+            <li>
+              <strong>Controller:</strong> In the backend, the controller handles the logic for managing requests, interacting with the database, and sending responses to the client.
+            </li>
+            <li>
+              <strong>Model:</strong> Represents the data schema of the application, which interacts with the database to handle data storage and retrieval (e.g., MongoDB).
+            </li>
+            <li>
+              <strong>Environment Variables (.env):</strong> A file where sensitive configuration details such as API keys and database credentials are stored securely.
+            </li>
+            <li>
+              <strong>License:</strong> A legal agreement granting the buyer specific rights to use, modify, and distribute the software under defined terms.
+            </li>
+          </ul>
+        </div>
+    
+        <!-- References and External Links -->
+        <div class="references">
+          <h3>References and External Links</h3>
+          <ul>
+            <li><a href="https://reactjs.org/docs/getting-started.html" target="_blank">React Documentation</a></li>
+            <li><a href="https://razorpay.com/docs/" target="_blank">razorpay Documentation</a></li>
+            <li><a href="https://nodejs.org/en/docs/" target="_blank">Node.js Documentation</a></li>
+          </ul>
+        </div>
+    
+        <!-- Changelog -->
+        <div class="changelog">
+          <h3>Release History</h3>
+          <ul>
+            <li><strong>v1.0:</strong> Initial release of Garuda. Features include slot based appointments booking ,Billing,Booking through Whatsapp, User availability management , consultation management </li>
+          </ul>
+        </div>
+    
+        <!-- Final Thank You Note -->
+        <div class="thank-you">
+          <blockquote>
+            Thank you for purchasing the Garuda  application. We sincerely appreciate your support and hope that this application is very helpful. Should you have any questions or require assistance, feel free to reach out. Your success is our priority!
+          </blockquote>
+        </div>
+      </div>
+    </section>
+   
+    
+    </main>
+    <!-- End #main -->
+
+    <!-- ======= Footer ======= -->
+    <footer id="footer">
+      <div class="container">
+        <div class="copyright">
+          &copy; Copyright <strong><span>Garuda</span></strong>
+        </div>
+        <div class="credits">Designed by <a href="#">SquashApps</div>
+      </div>
+    </footer>
+    
+    <!-- End  Footer -->
+
+    <a
+      href="#"
+      class="back-to-top d-flex align-items-center justify-content-center"
+      ><i class="bi bi-arrow-up-short"></i
+    ></a>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/typed.js/typed.umd.js"></script>
+    <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Template Main JS File -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
